@@ -1,1 +1,1 @@
-[GPS Visualizer](https://www.gpsvisualizer.com) provides a free online service that plots your visited locations on a map. It accept JSON files downloaded from Google Takeout provided your location history is being recorded in Google Timeline.
+[GPS Visualizer](https://www.gpsvisualizer.com) provides a free online service that plots your visited locations on a map. It accept JSON files downloaded from [Google Takeout](https://github.com/wikityrey/google-timeline-geotag/wiki/Google-Takeout/_edit) provided your location history is being recorded in Google Timeline.
