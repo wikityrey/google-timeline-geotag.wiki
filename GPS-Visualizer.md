@@ -1,0 +1,1 @@
+[GPS Visualizer](https://www.gpsvisualizer.com) provides a free online service that plots your visited locations on a map. It accept JSON files downloaded from Google Transfer provided your location history is being recorded in Google Timeline.
